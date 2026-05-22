@@ -1,0 +1,22 @@
+# Virtual Environments
+venv/
+backend/venv/
+airflow/venv/
+
+# Node Modules
+frontend/node_modules/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Airflow specifics
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.db-journal
+airflow/webserver_config.py
+airflow/airflow.cfg
+airflow/standalone_admin_password.txt
+
+# Environment Variables
+.env
